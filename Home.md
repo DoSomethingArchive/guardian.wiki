@@ -29,6 +29,10 @@
 ### Reviewer
 * [ ] List of all Reportbacks reviewed
 
+### General
+* [ ] SlothKit DS Networking library
+* [ ] DRY Loading / No results views
+
 ## Phoenix
 
 ### GET `reportbacks`
