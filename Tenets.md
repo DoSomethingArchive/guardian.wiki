@@ -1,3 +1,5 @@
+## The Four Commandments
+
 - By default, we should trust our members and their submissions.
 - Our reviewing system should strive to aggregate impact in the most accurate way possible.
 - The reviewing interface should make reviewing one of the most enjoyable parts of a campaign lead’s job. In addition to enjoyment, the interface should strike a balance between allowing for fast reviewing and nuanced reviewing.
